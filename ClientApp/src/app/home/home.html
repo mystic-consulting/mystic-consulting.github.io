@@ -1,0 +1,46 @@
+<section class="hero container">
+  <div class="hero-copy">
+    <h1>We build for web, software and mobile.</h1>
+    <p class="lead">
+      Mystic Consulting is a development firm. We make websites in Angular, software in C# and .NET,
+      and apps for iOS.
+    </p>
+    <div class="hero-actions">
+      <a class="btn btn-primary btn-lg" [href]="site.contact.href">Talk about a project</a>
+      <a class="btn btn-outline-primary btn-lg" routerLink="/" fragment="services">See what we do</a>
+    </div>
+  </div>
+  <app-hero-art class="hero-art" />
+</section>
+
+<section class="container section" id="services" aria-labelledby="services-title">
+  <h2 id="services-title">What we do</h2>
+  @for (service of services; track service.name) {
+    <article class="service">
+      <img [src]="service.image" alt="" width="520" height="440" loading="lazy" />
+      <div>
+        <h3>{{ service.name }}</h3>
+        <p>{{ service.summary }}</p>
+        <ul class="tech" [attr.aria-label]="service.name + ' technologies'">
+          @for (item of service.tech; track item) {
+            <li>{{ item }}</li>
+          }
+        </ul>
+      </div>
+    </article>
+  }
+</section>
+
+<section class="apps" id="mystic-apps" aria-labelledby="apps-title">
+  <div class="container">
+    <app-apps-badge class="apps-badge" />
+    <div>
+      <h2 id="apps-title">Our apps carry a second name</h2>
+      <p>
+        When we make mobile apps and desktop software, we work as Mystic Apps. It&rsquo;s the same
+        company and the same people, so a project that needs a website and an app stays in one place.
+      </p>
+      <a routerLink="/about">More about the company</a>
+    </div>
+  </div>
+</section>

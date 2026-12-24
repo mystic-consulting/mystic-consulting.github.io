@@ -1,0 +1,129 @@
+.intro {
+  padding-bottom: 1rem;
+
+  h1 {
+    max-width: 50rem;
+  }
+}
+
+.names {
+  display: grid;
+  gap: 3rem;
+  margin-top: 2.5rem;
+
+  @media (min-width: 768px) {
+    grid-template-columns: repeat(2, minmax(0, 26rem));
+    gap: 6rem;
+  }
+}
+
+.name-logo {
+  display: block;
+  width: 15rem;
+  height: 15rem;
+  margin-bottom: 1.75rem;
+}
+
+.consulting-logo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1rem;
+  text-align: center;
+
+  img {
+    align-self: center;
+  }
+
+  span {
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+}
+
+.stack {
+  background: #f6f6f6;
+  padding-block: 5rem;
+
+  > .container {
+    display: grid;
+    gap: 3rem;
+    align-items: center;
+
+    @media (min-width: 992px) {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+      gap: 5rem;
+    }
+  }
+
+  dl {
+    margin: 2rem 0 0;
+
+    div {
+      display: grid;
+      grid-template-columns: 8rem 1fr;
+      padding-block: 0.75rem;
+      border-top: 2px solid #000;
+    }
+  }
+
+  dt {
+    font-weight: 500;
+  }
+
+  dd {
+    margin: 0;
+    font-family: var(--font-code);
+    font-size: 1.25rem;
+    font-weight: 700;
+  }
+}
+
+.process {
+  display: grid;
+  gap: 2.5rem;
+  margin: 2.5rem 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+
+  @media (min-width: 576px) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  @media (min-width: 992px) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  li {
+    counter-increment: step;
+
+    &::before {
+      content: counter(step);
+      display: grid;
+      place-items: center;
+      width: 4rem;
+      height: 4rem;
+      margin-bottom: 1.25rem;
+      border: 5px solid var(--ring, #000);
+      border-radius: 50%;
+      font-size: 1.375rem;
+      font-weight: 700;
+    }
+
+    &:nth-child(1) {
+      --ring: var(--mystic-blue);
+    }
+
+    &:nth-child(2) {
+      --ring: var(--mystic-green);
+    }
+
+    &:nth-child(3) {
+      --ring: var(--mystic-coral);
+    }
+  }
+}

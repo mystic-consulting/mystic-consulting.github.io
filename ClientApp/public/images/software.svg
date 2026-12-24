@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 440" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="270" cy="220" r="205" stroke="#a7e66e" stroke-width="10"/>
+  <g stroke="#000" stroke-width="6">
+    <rect x="50" y="76" width="344" height="236" rx="16" fill="#000"/>
+  </g>
+  <circle cx="78" cy="102" r="7" fill="#39c3ef"/><circle cx="102" cy="102" r="7" fill="#a7e66e"/><circle cx="126" cy="102" r="7" fill="#fe7171"/>
+  <g stroke-width="8">
+    <path d="M80 142h52" stroke="#39c3ef"/><path d="M150 142h92" stroke="#fff"/>
+    <path d="M104 168h40" stroke="#39c3ef"/><path d="M162 168h64" stroke="#a7e66e"/><path d="M244 168h78" stroke="#fff"/>
+    <path d="M128 194h84" stroke="#fff"/><path d="M230 194h48" stroke="#fe7171"/>
+    <path d="M128 220h36" stroke="#39c3ef"/><path d="M182 220h112" stroke="#a7e66e"/>
+    <path d="M104 246h16" stroke="#fff"/>
+    <path d="M80 272h16" stroke="#fff"/>
+  </g>
+  <!-- database -->
+  <g stroke="#000" stroke-width="6" fill="#fff">
+    <path d="M316 262v98c0 17 34 30 76 30s76-13 76-30v-98"/>
+    <path d="M316 262v32c0 17 34 30 76 30s76-13 76-30v-32" fill="#a7e66e"/>
+    <path d="M316 327c0 17 34 30 76 30s76-13 76-30" fill="none"/>
+    <ellipse cx="392" cy="262" rx="76" ry="29"/>
+  </g>
+  <circle cx="346" cy="304" r="6" fill="#000"/>
+</svg>
