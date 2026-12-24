@@ -1,0 +1,202 @@
+@import '@fontsource-variable/montserrat/index.css';
+@import '@fontsource/anonymous-pro/latin-700.css';
+
+// Bootstrap, themed from the Mystic Consulting logo.
+$primary: #000;
+$light: #fff;
+$body-color: #000;
+$body-bg: #fff;
+$link-color: #000;
+$font-family-sans-serif: 'Montserrat Variable', Montserrat, system-ui, sans-serif;
+$font-size-base: 1.0625rem;
+$line-height-base: 1.65;
+$headings-font-weight: 700;
+$headings-line-height: 1.1;
+$headings-margin-bottom: 1rem;
+$lead-font-size: 1.25rem;
+$lead-font-weight: 400;
+$btn-font-weight: 600;
+$btn-border-width: 2px;
+$btn-border-radius: 50rem;
+$btn-border-radius-lg: 50rem;
+$btn-padding-x: 1.25rem;
+$btn-padding-x-lg: 1.75rem;
+$btn-padding-y-lg: 0.75rem;
+$btn-font-size-lg: 1.0625rem;
+$navbar-padding-x: 0.75rem;
+$navbar-light-color: #000;
+$navbar-light-hover-color: #000;
+$navbar-light-active-color: #000;
+$enable-smooth-scroll: false;
+
+@import 'bootstrap/scss/functions';
+@import 'bootstrap/scss/variables';
+@import 'bootstrap/scss/variables-dark';
+@import 'bootstrap/scss/maps';
+@import 'bootstrap/scss/mixins';
+@import 'bootstrap/scss/utilities';
+@import 'bootstrap/scss/root';
+@import 'bootstrap/scss/reboot';
+@import 'bootstrap/scss/type';
+@import 'bootstrap/scss/containers';
+@import 'bootstrap/scss/grid';
+@import 'bootstrap/scss/buttons';
+@import 'bootstrap/scss/transitions';
+@import 'bootstrap/scss/nav';
+@import 'bootstrap/scss/navbar';
+@import 'bootstrap/scss/helpers';
+@import 'bootstrap/scss/utilities/api';
+
+// The three ring colours are too light for text on white. Use them for shapes only.
+:root {
+  --mystic-blue: #39c3ef;
+  --mystic-green: #a7e66e;
+  --mystic-coral: #fe7171;
+  --font-code: 'Anonymous Pro', ui-monospace, monospace;
+}
+
+h1 {
+  font-size: clamp(2.375rem, 1.5rem + 3.4vw, 4rem);
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+h2 {
+  font-size: clamp(1.75rem, 1.4rem + 1.5vw, 2.5rem);
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+
+h3 {
+  font-size: 1.625rem;
+}
+
+.lead {
+  max-width: 38rem;
+}
+
+:focus-visible {
+  outline: 3px solid #000;
+  outline-offset: 3px;
+}
+
+main:focus {
+  outline: none;
+}
+
+.section {
+  padding-block: 4.5rem;
+}
+
+.skip-link {
+  position: absolute;
+  top: 0.5rem;
+  left: 0.5rem;
+  z-index: 10;
+  padding: 0.5rem 1rem;
+  background: #000;
+  color: #fff;
+
+  &:not(:focus) {
+    transform: translateY(-200%);
+  }
+}
+
+.site-header {
+  padding-block: 0.75rem;
+
+  .nav-link {
+    font-weight: 600;
+    text-underline-offset: 0.5em;
+    text-decoration-thickness: 3px;
+
+    &:hover {
+      text-decoration: underline;
+    }
+
+    &.active {
+      text-decoration: underline;
+      text-decoration-color: var(--mystic-coral);
+    }
+  }
+
+  .navbar-nav {
+    gap: 0.5rem;
+  }
+
+  .navbar-toggler {
+    padding: 0.5rem 1rem;
+    border: 2px solid #000;
+    border-radius: 50rem;
+    color: #000;
+    font-size: 1rem;
+    font-weight: 600;
+  }
+}
+
+.lockup {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.lockup-name {
+  font-size: 1.0625rem;
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+
+  small {
+    font-size: 0.625rem;
+    font-weight: 600;
+  }
+}
+
+.site-footer {
+  background: #000;
+  color: #fff;
+
+  a:not(.btn) {
+    color: inherit;
+  }
+
+  :focus-visible {
+    outline-color: #fff;
+  }
+}
+
+.footer-contact {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding-block: 4rem;
+
+  h2 {
+    margin: 0;
+  }
+}
+
+.footer-base {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem 2rem;
+  padding-block: 1.5rem;
+  border-top: 1px solid #555;
+  font-size: 0.9375rem;
+
+  p {
+    margin: 0;
+  }
+
+  ul {
+    display: flex;
+    gap: 1.5rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+}

@@ -1,0 +1,89 @@
+.hero {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+  padding-block: 2rem 4rem;
+
+  @media (min-width: 992px) {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+    padding-block: 3rem 6rem;
+  }
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 2rem;
+}
+
+.hero-art {
+  width: 100%;
+  max-width: 40rem;
+  margin-inline: auto;
+}
+
+.service {
+  display: grid;
+  gap: 1.5rem;
+  align-items: center;
+  margin-top: 3.5rem;
+
+  img {
+    width: 100%;
+    max-width: 27rem;
+    height: auto;
+    margin-inline: auto;
+  }
+
+  p {
+    max-width: 34rem;
+  }
+
+  @media (min-width: 768px) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4rem;
+
+    &:nth-of-type(even) img {
+      order: 1;
+    }
+
+    &:nth-of-type(even) > div {
+      justify-self: end;
+    }
+  }
+}
+
+.tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-family: var(--font-code);
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.apps {
+  background: #f6f6f6;
+  padding-block: 5rem;
+
+  > .container {
+    display: grid;
+    gap: 2.5rem;
+    align-items: center;
+
+    @media (min-width: 768px) {
+      grid-template-columns: 20rem minmax(0, 36rem);
+      gap: 5rem;
+      justify-content: center;
+    }
+  }
+}
+
+.apps-badge {
+  width: min(100%, 20rem);
+  margin-inline: auto;
+}
