@@ -10,7 +10,7 @@ export const routes: Routes = [
     title: 'Mystic Consulting LLC | Web, Software, Mobile',
     data: {
       description:
-        'Mystic Consulting LLC builds websites, software and iOS apps with Angular, C# and .NET.',
+        'Mystic Consulting LLC builds accessible websites, software and iOS apps with Angular, C# and .NET.',
     },
   },
   {
@@ -19,7 +19,7 @@ export const routes: Routes = [
     title: 'About | Mystic Consulting LLC',
     data: {
       description:
-        'About Mystic Consulting LLC and Mystic Apps, and the technology we build with.',
+        'About Mystic Consulting LLC and Mystic Apps, our certified accessibility staff, and the technology we build with.',
     },
   },
   { path: '**', component: NotFound, title: 'Page not found | Mystic Consulting LLC' },

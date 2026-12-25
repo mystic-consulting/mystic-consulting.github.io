@@ -75,12 +75,18 @@ h3 {
   max-width: 38rem;
 }
 
-:focus-visible {
+// Bootstrap replaces the outline on buttons and nav links with a faint glow.
+:focus-visible,
+.btn:focus-visible,
+.nav-link:focus-visible,
+.navbar-toggler:focus {
   outline: 3px solid #000;
   outline-offset: 3px;
+  box-shadow: none;
 }
 
-main:focus {
+// Focused by script as a starting point, not something to interact with.
+[tabindex='-1']:focus {
   outline: none;
 }
 
@@ -105,6 +111,12 @@ main:focus {
 .site-header {
   padding-block: 0.75rem;
 
+  // Lets the links drop below the logo when text is enlarged.
+  .navbar,
+  .navbar-nav {
+    flex-wrap: wrap;
+  }
+
   .nav-link {
     font-weight: 600;
     text-underline-offset: 0.5em;
@@ -116,7 +128,7 @@ main:focus {
 
     &.active {
       text-decoration: underline;
-      text-decoration-color: var(--mystic-coral);
+      text-decoration-thickness: 4px;
     }
   }
 
@@ -161,7 +173,8 @@ main:focus {
     color: inherit;
   }
 
-  :focus-visible {
+  :focus-visible,
+  .btn:focus-visible {
     outline-color: #fff;
   }
 }
@@ -198,5 +211,10 @@ main:focus {
     margin: 0;
     padding: 0;
     list-style: none;
+  }
+
+  li a {
+    display: inline-block;
+    padding-block: 0.25rem;
   }
 }
