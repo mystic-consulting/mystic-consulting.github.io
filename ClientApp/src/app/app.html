@@ -1,22 +1,23 @@
 <a class="skip-link" href="#main" (click)="skipToContent($event)">Skip to content</a>
 
-<header class="site-header">
+<header class="site-header" (keydown.escape)="closeMenu()">
   <nav class="navbar navbar-expand-md container" aria-label="Main">
     <a class="navbar-brand lockup" routerLink="/">
       <img src="images/mark.svg" alt="" width="52" height="52" />
-      <span class="lockup-name">Mystic<br />Consulting <small>LLC</small></span>
+      <span class="lockup-name">Mystic <br />Consulting <small>LLC</small></span>
     </a>
     <button
+      #menuButton
       class="navbar-toggler"
       type="button"
       aria-controls="site-menu"
       [attr.aria-expanded]="menuOpen()"
       (click)="menuOpen.set(!menuOpen())"
     >
-      {{ menuOpen() ? 'Close' : 'Menu' }}
+      Menu
     </button>
     <div class="collapse navbar-collapse" id="site-menu" [class.show]="menuOpen()">
-      <ul class="navbar-nav ms-auto align-items-md-center">
+      <ul class="navbar-nav ms-auto align-items-md-center" role="list">
         <li class="nav-item">
           <a
             class="nav-link"
@@ -50,7 +51,7 @@
     </div>
     <div class="footer-base">
       <p>&copy; {{ year }} {{ site.name }}, also doing business as Mystic Apps</p>
-      <ul>
+      <ul role="list">
         <li><a routerLink="/">Home</a></li>
         <li><a routerLink="/about">About</a></li>
       </ul>

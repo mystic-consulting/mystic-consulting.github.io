@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 440" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="270" cy="220" r="205" stroke="#000" stroke-width="10"/>
+  <g stroke="#000" stroke-width="6">
+    <rect x="50" y="92" width="400" height="264" rx="16" fill="#fff"/>
+    <path d="M50 138h400"/>
+  </g>
+  <circle cx="78" cy="115" r="7" fill="#39c3ef"/><circle cx="102" cy="115" r="7" fill="#a7e66e"/><circle cx="126" cy="115" r="7" fill="#fe7171"/>
+  <rect x="152" y="106" width="270" height="18" rx="9" fill="#ececec"/>
+  <!-- person with open arms, in the logo's three rings -->
+  <g stroke-width="7">
+    <circle cx="140" cy="236" r="60" stroke="#39c3ef"/><circle cx="150" cy="246" r="60" stroke="#a7e66e"/><circle cx="160" cy="256" r="60" stroke="#fe7171"/>
+  </g>
+  <circle cx="150" cy="211" r="10" fill="#000"/>
+  <path d="M120 233l30 6 30-6M150 239v24M150 263l-15 32M150 263l15 32" stroke="#000" stroke-width="9"/>
+  <!-- content, with a clearly focused button -->
+  <g stroke="#000" stroke-width="8"><path d="M254 178h150M254 204h110"/></g>
+  <g stroke="#707070" stroke-width="5"><path d="M254 232h150M254 250h126"/></g>
+  <rect x="246" y="278" width="166" height="56" rx="28" stroke="#000" stroke-width="5"/>
+  <rect x="256" y="288" width="146" height="36" rx="18" fill="#000"/>
+  <path d="M296 306h66" stroke="#fff" stroke-width="7"/>
+</svg>

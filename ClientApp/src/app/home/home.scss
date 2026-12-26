@@ -76,7 +76,7 @@
     align-items: center;
 
     @media (min-width: 768px) {
-      grid-template-columns: 20rem minmax(0, 36rem);
+      grid-template-columns: minmax(0, 20rem) minmax(0, 36rem);
       gap: 5rem;
       justify-content: center;
     }

@@ -20,6 +20,7 @@
 .name-logo {
   display: block;
   width: 15rem;
+  max-width: 100%;
   height: 15rem;
   margin-bottom: 1.75rem;
 }
@@ -79,6 +80,29 @@
     font-family: var(--font-code);
     font-size: 1.25rem;
     font-weight: 700;
+  }
+}
+
+.accessibility {
+  display: grid;
+  gap: 2.5rem;
+  align-items: center;
+
+  img {
+    width: 100%;
+    max-width: 30rem;
+    height: auto;
+    margin-inline: auto;
+  }
+
+  h3 {
+    margin-top: 1.75rem;
+    font-size: 1.25rem;
+  }
+
+  @media (min-width: 992px) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 5rem;
   }
 }
 

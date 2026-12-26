@@ -21,7 +21,7 @@
       <div>
         <h3>{{ service.name }}</h3>
         <p>{{ service.summary }}</p>
-        <ul class="tech" [attr.aria-label]="service.name + ' technologies'">
+        <ul class="tech" role="list">
           @for (item of service.tech; track item) {
             <li>{{ item }}</li>
           }

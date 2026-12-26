@@ -35,5 +35,12 @@ export class Home {
         'Apps designed first for iPhone and iPad, connected to the same .NET backend as your website when you need both.',
       tech: ['iOS', '.NET'],
     },
+    {
+      name: 'Accessibility',
+      image: 'images/accessibility.svg',
+      summary:
+        'Websites that people with disabilities can use. Our certified staff can build accessibility into a new site, or update an existing site that falls short.',
+      tech: ['WCAG 2.1', 'CPWA certified'],
+    },
   ];
 }
